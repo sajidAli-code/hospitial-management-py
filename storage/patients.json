@@ -1,0 +1,20 @@
+[
+    {
+        "id": "LWT89M",
+        "name": "John Doe",
+        "age": 24,
+        "phone": "+1 234 2342345",
+        "address": "London Uk",
+        "emergency_contact": "+1 234 25532456",
+        "blood_group": "B+"
+    },
+    {
+        "id": "XQHS20",
+        "name": "Alice John",
+        "age": 23,
+        "phone": "+1 23 456890",
+        "address": "Ohio Uk",
+        "emergency_contact": "+1 23459",
+        "blood_group": "B-"
+    }
+]
